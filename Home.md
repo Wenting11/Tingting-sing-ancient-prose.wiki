@@ -1,1 +1,1 @@
-Welcome to the Tingting-sing-ancient-prose wiki!
+第一次试用
